@@ -1,0 +1,16 @@
+{
+  "name": "@vofus-skills/planning",
+  "version": "1.0.0",
+  "description": "Structured planning workflow for software tasks. Use when the user asks to plan, create a plan, break down a task, create a checklist, track progress, or mentions planning, tasks, milestones, or phased work.",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "assets"
+  ],
+  "pi": {
+    "skills": ["./"]
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
