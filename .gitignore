@@ -1,0 +1,27 @@
+# Generated / build output
+skills/
+
+# Plans are agent-local progress tracking, not shared across clones
+plans/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# IDEs and editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*.local
+.env.local

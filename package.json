@@ -1,0 +1,22 @@
+{
+  "name": "@vofus-skills/monorepo",
+  "version": "1.0.0",
+  "description": "Monorepo for AI agent skills by vofus",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "create-skill": "bash scripts/create-skill.sh"
+  },
+  "keywords": [
+    "ai-agent",
+    "skills",
+    "agent-skills",
+    "pi",
+    "coding-agent"
+  ],
+  "author": "vofus",
+  "license": "MIT",
+  "private": true
+}
