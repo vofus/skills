@@ -1,0 +1,17 @@
+{
+  "name": "@vofus-skills/github-releases",
+  "version": "1.0.0",
+  "description": "Получает информацию о последних релизах GitHub-репозитория: описание изменений, разбитых по категориям (новые возможности, исправления, breaking changes), с ссылками на PR и commits. Вывод на русском языке.",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "scripts",
+    "references"
+  ],
+  "pi": {
+    "skills": ["./"]
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
