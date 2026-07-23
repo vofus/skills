@@ -8,7 +8,7 @@
 
 **Namespace:** `@vofus-skills`
 **Установка всех скиллов:** `npx skills add vofus-skills/my-skills -g`
-**Установка отдельного скилла:** `npm install -g @vofus-skills/<skill-name>`
+**Установка отдельного скилла:** `npx skills add vofus/skills --skill <skill-name> -g`
 
 ## Technology Stack
 
@@ -206,6 +206,7 @@ npx skills add vofus-skills/my-skills -g --agent pi
 3. Убедись, что `name` в frontmatter совпадает с именем директории
 4. `description` должен быть конкретным (что делает + когда использовать)
 5. Проверь валидацию: имя 1-64 chars, `[a-z0-9-]`, без `-` на концах, без `--`
+6. Добавь строку о новом скилле в таблицу «Скиллы» в `README.md`
 
 ### При редактировании скилла
 
@@ -237,3 +238,4 @@ npx skills add vofus-skills/my-skills -g --agent pi
 - [ ] `package.json` содержит `publishConfig.access: "public"`
 - [ ] `package.json` содержит `files` с перечислением файлов скилла
 - [ ] `name` в SKILL.md совпадает с `<skill-name>` в `@vofus-skills/<skill-name>`
+- [ ] Новая строка добавлена в таблицу «Скиллы» в `README.md`
